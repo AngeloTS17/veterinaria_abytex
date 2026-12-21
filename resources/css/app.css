@@ -13,6 +13,19 @@
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
 
+    --font-display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    --color-aby-bg: #FAF9F6;
+    --color-aby-card: #FFFFFF;
+    --color-aby-line: #E5E7EB;
+    --color-aby-ink: #0F172A;
+    --color-aby-muted: #475569;
+    --color-aby-primary: #0F766E;
+    --color-aby-primary-dark: #115E59;
+    --color-aby-accent: #D97706;
+    --color-aby-soft: #EEF5F3;
+
     --radius-lg: var(--radius);
     --radius-md: calc(var(--radius) - 2px);
     --radius-sm: calc(var(--radius) - 4px);

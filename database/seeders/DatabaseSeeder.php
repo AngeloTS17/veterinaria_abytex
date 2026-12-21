@@ -16,6 +16,7 @@ class DatabaseSeeder extends Seeder
             SiteSettingSeeder::class,
             CatalogoSeeder::class,
             EquipoContenidoSeeder::class,
+            PostSeeder::class,
             ClientesSeeder::class,
             ClinicaSeeder::class,
         ]);

@@ -21,6 +21,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
  * @property int $sort_order
  * @property Collection<int, Appointment> $appointments
  * @property Collection<int, MedicalRecord> $medicalRecords
+ * @property Collection<int, Post> $posts
  */
 #[Fillable([
     'name',
@@ -55,5 +56,11 @@ class TeamMember extends Model
     public function medicalRecords(): HasMany
     {
         return $this->hasMany(MedicalRecord::class);
+    }
+
+    /** @return HasMany<Post, $this> */
+    public function posts(): HasMany
+    {
+        return $this->hasMany(Post::class);
     }
 }
